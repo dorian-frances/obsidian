@@ -1,0 +1,11 @@
+# Aujourd'hui
+- **Ce que j'ai fait hier ?**
+	- ✅ Conception Gestion de virements
+- **Ce que je vais faire aujourd'hui ?**
+	- ✅ Rebasing pour l'execution des virements différé et récurrent
+	- ✅ RDP EPIC Gestion des virements
+	- ✅ Challenge de la conception par Eric et Manuel ?
+	- Question sur différents edge-case de gestion de la programmation (Victoire)
+		- Gestion des dates de report de la prochaine occurence
+		- Que faire lors de la mise en pause d'une programmation si l'on dépasse la programmation
+		- Lorsque l'on modifie une programmation, comment est calculé la date de la prochaine occurence ?

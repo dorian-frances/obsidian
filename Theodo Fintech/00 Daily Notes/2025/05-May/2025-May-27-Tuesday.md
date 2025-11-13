@@ -1,0 +1,26 @@
+# Aujourd'hui
+- ![[2025-May-26-Monday#Cas d'erreurs de la création d'un virement]]
+- ✅ Création d'un virement immédiat
+	- Happy path ✅
+	- Compte 
+		- Inactif 🟠 (attention à renvoyer le code d'erreur en local)
+		- Bloqué 🟠 (attention à renvoyer le code d'erreur en local)
+	- Solde insuffisant 🟠 (attention à renvoyer le code d'erreur)
+- ✅ Last beneficiaries :
+	- J'ai fait deux virement au même bénéficiaire (ce bénéficiaire n'apparait qu'une fois) ✅
+	- Les bénéficiaires qui n'ont pas reçu de virements n'apparaissent pas ✅
+	- Avec un autre bénéficiaire, je vois bien apparaitre en haut de la liste le bénéficiaire pour qui j'ai fait le virement en dernier ✅
+- ✅ Création de programmation
+	- `RECURRING`
+		- Happy path ✅
+		- Date de début avant aujourd'hui -> erreur ✅
+		- Date de fin avant date de début -> erreur ✅
+		- Fréquence inconnue -> erreur ✅
+	- `DEFERRED` 
+		- Happy path ✅
+		- Date de début avant aujourd'hui -> erreur ✅
+- 🔴 Les erreurs ne sont pas correctements mappé vers le front (avec le code d'erreur)
+	- -> Réfléchis avec Eric
+- 🟠 Récupération du code de CRON
+- 🟢 Création de la collection permettant de nourrir un compte avec des transactions (stocké dans notre code).
+

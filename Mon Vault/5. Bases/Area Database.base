@@ -1,0 +1,19 @@
+formulas: {}
+display: {}
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - contains(property.tags, "area")
+    order:
+      - file.name
+      - file.ctime
+      - file.mtime
+    sort:
+      - column: file.name
+        direction: ASC
+      - column: file.mtime
+        direction: ASC
+    columnSize:
+      file.ctime: 229

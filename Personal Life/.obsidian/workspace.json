@@ -1,0 +1,211 @@
+{
+  "main": {
+    "id": "740462eea13c7b4f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e11c2b560b2672b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "29a1ff3572b68442",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Projets/Acheter mon premier appartement.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Acheter mon premier appartement"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "836578d81999c52d",
+    "type": "split",
+    "children": [
+      {
+        "id": "7f2085f044237b44",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0d7ea6bebc62c11f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ef2a7f47a3fa1efa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#task",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1c562c2f99c7decf",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 353.5
+  },
+  "right": {
+    "id": "962510d843a0f8f3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a3b46741d3bb17a3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "39e8207aba6e3863",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Comment est-ce que l'on doit configurer une SPA avec CloudFront.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Comment est-ce que l'on doit configurer une SPA avec CloudFront"
+            }
+          },
+          {
+            "id": "0c52e2c1518baa01",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Welcome.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Welcome"
+            }
+          },
+          {
+            "id": "cf814e53d800212d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "1eb036927fb4ad67",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Comment est-ce que l'on doit configurer une SPA avec CloudFront.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Comment est-ce que l'on doit configurer une SPA avec CloudFront"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "daily-notes:Open today's daily note": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "29a1ff3572b68442",
+  "lastOpenFiles": [
+    "Bases Test.md",
+    "Projets/Acheter mon premier appartement.md",
+    "Comprendre la gestion des instances dans un Cluster AWS.md",
+    "Daily Notes/2025/02-February/2025-02-16-Sunday.md",
+    "Medias/CleanShot 2025-02-18 at 21.19.58@2x.png",
+    "Daily Notes/2025/02-February/2025-02-19-Wednesday.md",
+    "Daily Notes/2025/02-February/2025-02-17-Monday.md",
+    "Comment est-ce que l'on doit configurer une SPA avec CloudFront.md",
+    "Ma première base de données de test.base",
+    "Projets/GEBIO.md",
+    "Deep House.md",
+    "Projets/Créer une extension Raycast.md",
+    "Projets/Enterrement de vie de garçon de Hugues.md",
+    "Projets/Organiser un jeu Spotify Wrapped pour le nouvel an.md",
+    "Projets/Dojo Refactoring.md",
+    "Inbox.md",
+    "Les idées d'extensions Raycast.md",
+    "Prompt utilisé pour faire une review automatisé.md",
+    "Elargissement du prêt à taux zéro en 2025.md",
+    "Templates/Template, Offre d'appartement.md",
+    "Templates/Template, Daily Note.md",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "2025-03-29-Saturday.md",
+    "2025-03-29.md",
+    "Rolling Update AWS.md",
+    "Medias",
+    "Mood Board.md",
+    "Daily Notes/2025/02-February",
+    "Daily Notes/2025",
+    "Comment faire ?.md",
+    "OKOK.md",
+    "Projets",
+    "Templates",
+    "Daily Notes"
+  ]
+}

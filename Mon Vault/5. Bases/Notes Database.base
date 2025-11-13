@@ -1,0 +1,21 @@
+filters:
+  and:
+    - contains(property.tags, "note")
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - contains(property.tags, "note")
+        - not(contains(file.name, "template"))
+        - contains(property.Project, "[[Suivi psychologique]]")
+    columnSize:
+      file.name: 562
+    sort:
+      - column: file.name
+        direction: DESC
+  - type: table
+    name: Écriture View
+    filters:
+      and:
+        - contains(property.Areas, "[[Écriture]]")

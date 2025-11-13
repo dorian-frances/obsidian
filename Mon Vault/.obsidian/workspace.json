@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "08e677cc3791d761",
+    "type": "split",
+    "children": [
+      {
+        "id": "9067e37830eee28e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f43c422cf83324cc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1. PROJECT/Acheter mon premier appartement.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Acheter mon premier appartement"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8e0dc0f7af5f6a67",
+    "type": "split",
+    "children": [
+      {
+        "id": "3384bb58ddb46202",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "97fa623c12ce5a6e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "bf5b357049339c0b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "13251db0df33c597",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "051beb246fc7e3a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2711f281d65f5b3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fec17fc87a0920ce",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1. PROJECT/Suivi psychologique.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Suivi psychologique"
+            }
+          },
+          {
+            "id": "e0636beb49f5bd43",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Écriture.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Écriture"
+            }
+          },
+          {
+            "id": "1f4dbaa6a9b70a28",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "dcf21843ade267b1",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Écriture.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Écriture"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "f43c422cf83324cc",
+  "lastOpenFiles": [
+    "1. PROJECT/Suivi psychologique.md",
+    "Session du 2024-11-20 - Première séance avec explication de mon problème.md",
+    "1. PROJECT/Acheter mon premier appartement.md",
+    "Untitled.base",
+    "2025-09-02.md",
+    "J'ai peur de me dire que ça pourrait fonctionner.md",
+    "La volonté de mon père de montrer que c'est le plus fort.md",
+    "Les mots justes.md",
+    "Session du 2025-03-11 - Discuter des émotions et comment je les ressens.md",
+    "4. Templates/(template) session de psy.md",
+    "Session du 2025-02-11 - Explications des conflits du passé.md",
+    "Session du 2025-01-21 - Première séance avec ma nouvelle psy.md",
+    "5. Bases/Notes Database.base",
+    "5. Bases/Area Database.base",
+    "5. Bases/Project Bases.base",
+    "5. Bases/Untitled.md",
+    "5. Bases",
+    "2. AREAS/Écriture.md",
+    "4. Templates/(template) project.md",
+    "2. AREAS/Untitled.md",
+    "4. Templates/(template) note.md",
+    "4. Templates",
+    "3. ARCHIVES",
+    "3. NOTES",
+    "2. AREAS",
+    "1. PROJECT",
+    "Apprendre à bien manger.md",
+    "Welcome.md"
+  ]
+}

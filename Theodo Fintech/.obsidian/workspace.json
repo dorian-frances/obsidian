@@ -1,0 +1,213 @@
+{
+  "main": {
+    "id": "a8bfe160e6defcc7",
+    "type": "split",
+    "children": [
+      {
+        "id": "9e9afd3ca02d56a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "afbb91a3695778b1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00 Daily Notes/2025/09-September/2025-09-02-Tuesday.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2025-09-02-Tuesday"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3f08ab2223532a94",
+    "type": "split",
+    "children": [
+      {
+        "id": "e425a5ddbd891a94",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c7163b502cdd896b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabeticalReverse",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5494cdf2d325f9e3",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "6000704c1248d578",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "545f545d0463b16e",
+    "type": "split",
+    "children": [
+      {
+        "id": "6df155ff3d293dca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e0f130d48880e6e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "00 Daily Notes/2025/09-September/2025-09-02-Tuesday.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 2025-09-02-Tuesday"
+            }
+          },
+          {
+            "id": "cf0ee53e6d2758ee",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Daily Notes/2025/February-02/2025-February-19-Wednesday.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 2025-February-19-Wednesday"
+            }
+          },
+          {
+            "id": "a5a781f3dcb6eee6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "7f9fc41193872585",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Daily Notes/2025/February-02/2025-February-19-Wednesday.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 2025-February-19-Wednesday"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "daily-notes:Open today's daily note": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "afbb91a3695778b1",
+  "lastOpenFiles": [
+    "Migration du module bank en microservice.md",
+    "BPMN - Formation théorique & pratique.md",
+    "Construire mon vault Obsidian pour le travail.md",
+    "_bases/dailys.base",
+    "_bases/(base) Easy Pro.base",
+    "00 Daily Notes/2025/09-September/2025-09-02-Tuesday.md",
+    "_templates/(template) Note de réunion.md",
+    "Création des connecteurs back pour les partenaire à intégrer.md",
+    "Easy Pro Bank - Les sujets techs à traiter.md",
+    "00 Daily Notes/2025/07-July/2025-07-02-Wednesday.md",
+    "_templates/(template) Daily Note.md",
+    "01 Projects/(project) Easy Pro.md",
+    "01 Projects/(project) Pass Entrepreneur.md",
+    "_bases",
+    "deadae.md",
+    "Les sujets en cours.md",
+    "OpenSearch.md",
+    "Trusteer.md",
+    "WIP.base",
+    "00 Daily Notes/2025/09-September",
+    "Daily Notes/2025/08-August/2025-08-21-Thursday.md",
+    "Daily Notes/2025/08-August",
+    "2025-08-20.md",
+    "00 Daily Notes/2025/07-July/2025-July-02-Wednesday.md",
+    "A-Photo.md",
+    "00 Daily Notes/2025/07-July",
+    "00 Daily Notes/2025/05-May/2025-May-23-Friday.md",
+    "00 Daily Notes/2025/05-May/2025-May-27-Tuesday.md",
+    "00 Daily Notes/2025/05-May/2025-May-26-Monday.md",
+    "light.md",
+    "_medias/CleanShot 2025-05-26 at 18.26.21@2x.png",
+    "00 Daily Notes/2025/05-May",
+    "00 Daily Notes/2025/02-February/2025-February-18-Tuesday.md",
+    "00 Daily Notes/2025/02-February/2025-February-19-Wednesday.md",
+    "_medias/response (1).json",
+    "Untitled 1",
+    "_medias/CleanShot 2025-02-14 at 12.29.04.png",
+    "_medias/CleanShot 2025-02-14 at 12.22.22.png",
+    "_medias/CleanShot 2025-02-14 at 12.18.45.png"
+  ]
+}
